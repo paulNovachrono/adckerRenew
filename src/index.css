@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+GB+S+Guides:ital@0;1&display=swap');
+
+
+@import "tailwindcss";
+
+@theme {
+    --default-font-family: "Kumbh Sans", sans-serif;
+    --font-accent: "Playwrite GB S Guides", serif;
+}
+
+/* Hide scrollbar globally for the entire page */
+html, body {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, and newer Edge */
+}
+
+@utility scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    /* Hides scrollbars in Firefox */
+    &::-webkit-scrollbar {
+        display: none;
+        /* Hides scrollbars in Chrome/Safari/Edge */
+    }
+}
